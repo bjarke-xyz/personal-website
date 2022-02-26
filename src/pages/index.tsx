@@ -29,9 +29,9 @@ const Socials = () => (
     `}</style>
     <ul>
       <li title="Email">
-        <a href="mailto:bjarke.tobiesen@gmail.com">
+        <a href="mailto:[REDACTED]">
           <EmailIcon />
-          <span>bjarke.tobiesen@gmail.com</span>
+          <span>[REDACTED]</span>
         </a>
       </li>
       <li title="GitHub">
