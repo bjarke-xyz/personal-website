@@ -69,7 +69,7 @@
       "name": "Fuelprices",
       "urls": {
         "main": "https://fuelprices.bjarke.xyz",
-        "github": "https://github.com/bjarke-xyz/fuelprices"
+        "github": "https://github.com/bjarke-xyz/div#api-fuelprices"
       }
     },
     {
@@ -89,7 +89,7 @@
       "name": "Timetracker",
       "urls": {
         "main": "https://div.bjarke.xyz/timetracker/",
-        "github": "https://github.com/bjarke-xyz/div/tree/main/src/timetracker"
+        "github": "https://github.com/bjarke-xyz/div/tree/main/frontend/timetracker"
       }
     },
     {
