@@ -154,7 +154,7 @@
       }
     },
     {
-      "description": "Info screen for popular cryptocurrencies. Written in nodejs and express, using pug as templating language. Using the <a class='with-underline' target=\"_blank\" href=\"https://min-api.cryptocompare.com/\">cryptocompare api</a>. Deployed using <del><a class='with-underline' target=\"_blank\" href=\"https://www.heroku.com/home\">Heroku</a></del> <a class='with-underline' target=\"_blank\" href=\"https://fly.io\">Fly.io</a>.",
+      "description": "Info screen for popular cryptocurrencies. Written in nodejs and express, using pug as templating language. Using the <a class='with-underline' target=\"_blank\" href=\"https://min-api.cryptocompare.com/\">cryptocompare api</a>. Deployed using <del><a class='with-underline' target=\"_blank\" href=\"https://www.heroku.com/home\">Heroku</a></del> <del><a class='with-underline' target=\"_blank\" href=\"https://fly.io\">Fly.io</a></del>.",
       "disabled": false,
       "images": [
         {
@@ -169,9 +169,7 @@
         "to": "2018-08-08T22:10:00+02:00"
       },
       "name": "crypto_info",
-      "urls": {
-        "main": "https://crypto-info.fly.dev/coins"
-      }
+      "urls": {}
     },
     {
       "description": "Website featuring a gallery of the owner's painted pictures, various audio files, and more. Also includes an admin panel for managing the image gallery and audio files. Techonologies used: PHP/Laravel, MySQL.",
