@@ -73,7 +73,7 @@
       }
     },
     {
-      "description": "Simple time tracking application, for tracking how much time has been spent doing what tasks. Created with React and TypeScript. Data is persisted to localStorage, so it is not lost when restarting the browser or computer. Hosted on <a class='with-underline' target=\"_blank\" href=\"https://www.hetzner.com\">Hetzner</a>.",
+      "description": "Simple time tracking application, for tracking how much time has been spent doing what tasks. Created with React and TypeScript. Data is persisted to localStorage, so it is not lost when restarting the browser or computer",
       "disabled": true,
       "images": [
         {
@@ -114,7 +114,7 @@
       }
     },
     {
-      "description": "This website! Made using plain HTML and CSS, and a tiny bit of Go to produce the HTML files with a folder structure that makes the URL's look nice. No JavaScript :). Hosted on <a class='with-underline' target=\"_blank\" href=\"https://www.hetzner.com/\">Hetzner</a>.",
+      "description": "This website! Made using plain HTML and CSS, and a tiny bit of Go to produce the HTML files with a folder structure that makes the URL's look nice. No JavaScript :)",
       "disabled": false,
       "images": [
         {
